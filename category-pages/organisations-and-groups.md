@@ -53,7 +53,7 @@ Groups that bring people together, in person or online.
 
 ## Open access and open science
 
-Groups working to make research available to everyone. You can find the collections and catalogues they support on the [open science](https://opensourceaustralia.guide/open-science) page.
+Groups working to make research available to everyone. You can find the collections and catalogues they support on the [open science](/open-science) page.
 
 {% assign group = entries | where: "type", "open-science" | sort_natural: "slug" %}
 {% for entry in group %}
