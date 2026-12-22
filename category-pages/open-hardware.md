@@ -1,8 +1,8 @@
 ---
 layout: category
-category: open-source-hardware
-title: Open source hardware
-permalink: /open-source-hardware
+category: open-hardware
+title: Open hardware
+permalink: /open-hardware
 research_backlog_anchor: open-hardware
 ---
 
