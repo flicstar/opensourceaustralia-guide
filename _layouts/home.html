@@ -25,7 +25,7 @@ layout: default
         </a>
 
         <a class="category-card" href="/open-hardware">
-          {% assign category = site.data.categories | where: "slug", "open-source-hardware" | first %}
+          {% assign category = site.data.categories | where: "slug", "open-hardware" | first %}
           {% assign icon_path = "icons/" | append: category.icon | append: ".svg" %}
           <div class="category-card__header">
             <div class="category-card__icon">{% include {{ icon_path }} %}</div>
@@ -74,8 +74,8 @@ layout: default
           <p class="category-card__description">Research anyone can check.</p>
         </a>
 
-        <a class="category-card" href="/government">
-          {% assign category = site.data.categories | where: "slug", "government" | first %}
+        <a class="category-card" href="/open-government">
+          {% assign category = site.data.categories | where: "slug", "open-government" | first %}
           {% assign icon_path = "icons/" | append: category.icon | append: ".svg" %}
           <div class="category-card__header">
             <div class="category-card__icon">{% include {{ icon_path }} %}</div>

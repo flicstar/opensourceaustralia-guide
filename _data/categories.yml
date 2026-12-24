@@ -11,14 +11,23 @@
   description: >-
     Australian free and open source software projects, from infrastructure and public interest technology to developer tools.
 
-- slug: open-source-hardware
-  title: Open source hardware
+- slug: open-hardware
+  title: Open hardware
   type: whats-out-there
   icon: hardware
   summary: >-
     Openly licensed hardware designs, makerspaces and repair-friendly devices.
   description: >-
     Hardware designs that anyone can study, modify and build.
+
+- slug: open-source-ai
+  title: Open source AI
+  type: whats-out-there
+  icon: ai
+  summary: >-
+    Open models, weights and training data.
+  description: >-
+    Open source AI in Australia: open models and weights, training data transparency, and what counts as open.
 
 - slug: open-data
   title: Open data
@@ -47,6 +56,15 @@
   description: >-
     Australian open standards for software, data and interoperability.
 
+- slug: open-web
+  title: Open web
+  type: whats-out-there
+  icon: openweb
+  summary: >-
+    Fediverse servers, open protocols and personal websites.
+  description: >-
+    Australian corners of the open web: fediverse servers, the people hosting them, IndieWeb sites and the protocols behind them.
+
 - slug: open-science
   title: Open science
   type: whats-out-there
@@ -55,6 +73,33 @@
     Open access research: publications, data and methods.
   description: >-
     Australian open science: open access research, publications, data and methods.
+
+- slug: open-education
+  title: Open education
+  type: whats-out-there
+  icon: education
+  summary: >-
+    Open textbooks and openly licensed teaching material.
+  description: >-
+    Australian open education: open textbooks, the CAUL OER Collective, and openly licensed teaching and learning resources.
+
+- slug: open-culture
+  title: Open culture
+  type: whats-out-there
+  icon: culture
+  summary: >-
+    Openly licensed cultural heritage and collections.
+  description: >-
+    Australian open culture: Wikimedia projects, open GLAM collections, and guidance on Indigenous cultural and intellectual property.
+
+- slug: open-agriculture
+  title: Open agriculture
+  type: whats-out-there
+  icon: agriculture
+  summary: >-
+    Open source tools and data for food and farming.
+  description: >-
+    Australian open agriculture: open source software for food and farming, seed saving networks, and openly licensed agricultural data.
 
 - slug: businesses-and-suppliers
   title: Businesses and suppliers
@@ -65,8 +110,8 @@
   description: >-
     Consultancies, hosting providers, trainers and suppliers working with open source software, hardware and data in Australia.
 
-- slug: government
-  title: Government procurement and policy
+- slug: open-government
+  title: Open government
   type: whats-out-there
   icon: government
   summary: >-
