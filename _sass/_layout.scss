@@ -208,6 +208,10 @@
 /**
  * Posts
  */
+.page-article {
+  max-width: var(--measure);
+}
+
 .post-header {
   margin-bottom: $spacing-unit;
 }
