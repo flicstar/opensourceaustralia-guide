@@ -1,7 +1,9 @@
 ---
 layout: category
-title: Explore
+title: "Explore"
 permalink: /explore
+description: "Browse Australian open source by category: software, hardware, data, APIs, standards, science, education, culture, government, and the people behind it all."
+image: /assets/images/logo.png
 ---
 
 {% assign categories = site.data.categories %}
