@@ -1,0 +1,26 @@
+{
+  "files": [
+    "README.md"
+  ],
+  "imageSize": 100,
+  "commit": false,
+  "commitType": "docs",
+  "commitConvention": "angular",
+  "contributors": [
+    {
+      "login": "mitra42",
+      "name": "Mitra Ardron",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2242709?v=4",
+      "profile": "http://www.mitra.biz",
+      "contributions": [
+        "content"
+      ]
+    }
+  ],
+  "contributorsPerLine": 7,
+  "skipCi": true,
+  "repoType": "github",
+  "repoHost": "https://github.com",
+  "projectName": "opensourceaustralia-guide",
+  "projectOwner": "flicstar"
+}
