@@ -4,7 +4,7 @@ category: open-data
 title: "Open data"
 data_file: _data/category_data/open-data.yml
 permalink: /open-data
-description: Open data you can work with from federal and state government portals, civic tech, GLAM collections, transport, geospatial, energy and climate datasets.
+description: Open data you can work with from federal and state government portals, civic tech, transport, geospatial, energy and climate datasets.
 image: /assets/images/category/open-data.png
 issue_template: add-entry.yml
 ---
@@ -31,15 +31,6 @@ Australian Government agencies are expected to make their non-sensitive data ope
 Civic tech projects take government information that that anyone can see but few can use, and republish it in a form people can actually work with.
 
 {% assign group = entries | where: "type", "civic-tech" | sort_natural: "sort_key" %}
-{% for entry in group %}
-  {% include directory-entry.html entry=entry %}
-{% endfor %}
-
-## GLAM
-
-GLAM stands for Galleries, Libraries, Archives and Museums. Open GLAM is a movement for free and open access to digital cultural heritage: the collections, catalogues and digitised material that these institutions hold.
-
-{% assign group = entries | where: "type", "glam" | sort_natural: "sort_key" %}
 {% for entry in group %}
   {% include directory-entry.html entry=entry %}
 {% endfor %}

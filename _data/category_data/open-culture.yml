@@ -1,0 +1,13 @@
+---
+# GLAM
+
+- slug: glam-workbench
+  name: GLAM Workbench
+  url: https://glam-workbench.net/
+  type: glam
+  sort_key: "010"
+  status: active
+  added: 2026-08
+  verified: 2026-08
+  description: |
+    A maintained catalogue of Australian GLAM data sources, built by [Tim Sherratt](https://timsherratt.au/). Includes Trove, the National Library of Australia, and the Australian War Memorial among many others.

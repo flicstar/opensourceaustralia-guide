@@ -269,8 +269,9 @@
 
 - slug: care-principles
   name: CARE principles
-  type: open-data
-  description:
+  type: sovereignty-and-policy
+  description: |
+    CARE stands for Collective Benefit, Authority to Control, Responsibility and Ethics. These principles set expectations for data governance that supports Indigenous self-determination and benefit. They complement, rather than replace, the FAIR principles. See the [Global Indigenous Data Alliance](https://www.gida-global.org/) for more information.
 
 - slug: ckan
   name: CKAN
@@ -280,11 +281,12 @@
 - slug: fair-principles
   name: FAIR principles
   type: open-data
-  description:
+  description: |
+    FAIR stands for Findable, Accessible, Interoperable and Reusable. The principles guide how data and metadata are managed so they can be found, accessed, combined with other data and reused. FAIR does not necessarily mean data are open; access may be controlled when appropriate.
 
 - slug: glam
   name: GLAM
-  type: open-data
+  type: open-culture
   description: GLAM stands for Galleries, Libraries, Archives, and Museums. Open GLAM is an initiative that promotes free and open access to digital cultural heritage.
 
 - slug: gtfs
@@ -515,7 +517,8 @@
 - slug: indigenous-data-sovereignty
   name: Indigenous Data Sovereignty
   type: sovereignty-and-policy
-  description:
+  description: |
+    Indigenous Data Sovereignty is the right of Indigenous peoples to govern the collection, ownership, access and use of data about their peoples, lands and resources. It is grounded in Indigenous self-determination. See [Maiam nayri Wingara](https://www.maiamnayriwingara.org/) for more information.
 
 - slug: sovereign-capability
   name: Sovereign capability
