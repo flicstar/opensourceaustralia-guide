@@ -11,6 +11,15 @@ issue_template: add-entry.yml
 
 {% assign entries = site.data.category_data["open-culture"] %}
 
+You can walk into a gallery and look at a painting. Open culture asks the next question: can you download a high-resolution photograph of it, print it on a shirt, or cut it up and make something else? Usually the answer is no due to the copyright and licence attached to it.
+
+Open culture is about making collections available and free to use. Someone has digitised the material and put it online, and the copyright has expired or a licence says what you can do with it.
+
+Licences in open culture run along a spectrum. Some collections release everything under the most permissive terms. Others allow sharing without changes, or sharing but no commercial use. Plenty of material is free to look at and still locked down for reuse, and a lot has never been digitised at all.
+
+Openness is not automatically appropriate for every cultural work or body of knowledge because some knowledge carries obligations about who can hold it, share it, or speak for it. 
+he [Australian Institute of Aboriginal and Torres Strait Islander Studies](https://aiatsis.gov.au/) holds more than a million items you can search but not copy, and publishing any of it needs community permission. [Maiam nayri Wingara](https://www.maiamnayriwingara.org/) is an organisation that defines and advocates for Indigenous data sovereignty in Australia.
+
 ## GLAM
 
 GLAM stands for Galleries, Libraries, Archives and Museums. Open GLAM is a movement for free and open access to digital cultural heritage: the collections, catalogues and digitised material that these institutions hold.
@@ -20,11 +29,12 @@ GLAM stands for Galleries, Libraries, Archives and Museums. Open GLAM is a movem
   {% include directory-entry.html entry=entry %}
 {% endfor %}
 
-## Indigenous cultural knowledge and data
+## Languages
 
-Openness is not automatically appropriate for every cultural work or body of knowledge. Some knowledge carries obligations about who can hold it, share it, or speak for it.
-
-Indigenous Data Sovereignty and Indigenous Cultural and Intellectual Property are about who decides how information about Aboriginal and Torres Strait Islander people, communities and knowledge is collected and used. [Maiam nayri Wingara](https://www.maiamnayriwingara.org/) sets out principles for Indigenous data sovereignty in Australia. The [Global Indigenous Data Alliance](https://www.gida-global.org/) publishes the [CARE principles](/glossary#care-principles), which sit alongside [FAIR](/glossary#fair-principles) in open data.
+{% assign group = entries | where: "type", "languages" | sort_natural: "sort_key" %}
+{% for entry in group %}
+  {% include directory-entry.html entry=entry %}
+{% endfor %}
 
 ## Wikimedia
 
