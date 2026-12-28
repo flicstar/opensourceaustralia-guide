@@ -49,6 +49,7 @@ Crosslink to [Hackerspaces and makerspaces](#hackerspaces-and-makerspaces) page.
 - [Open science hardware foundation](opensciencehardware.org). No Australian connection.
 - [GOSH Open science hardware](https://openhardware.science/). No Australian connection.
 - [Steph Piper MakerQueen](https://www.makerqueen.com.au/). Soldering kits
+- [Frugal IoT](https://frugaliot.naturalinnovation.org). Stack for IoT in resource constrained environment. Boards; firmware; servers; logger; UX. Australia (Byron) based.
 
 ## Open APIs
 
