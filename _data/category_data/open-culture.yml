@@ -5,9 +5,20 @@
   name: GLAM Workbench
   url: https://glam-workbench.net/
   type: glam
-  sort_key: "010"
   status: active
   added: 2026-08
   verified: 2026-08
   description: |
     A maintained catalogue of Australian GLAM data sources, built by [Tim Sherratt](https://timsherratt.au/). Includes Trove, the National Library of Australia, and the Australian War Memorial among many others.
+
+# Languages
+
+- slug: austlang
+  name: AustLang
+  url: https://aiatsis.gov.au/austlang
+  type: languages
+  status: active
+  added: 2026-12
+  verified: 2026-12
+  description: |
+    An online database of Aboriginal and Torres Strait Islander languages that is free to search and cite online, but governed by [Indigenous Cultural and Intellectual Property](https://www.artslaw.com.au/information-sheet/indigenous-cultural-intellectual-property-icip-aitb/) (ICIP) protocols rather than unrestricted reuse licenses. Records describe languages, peoples and clans, and each carries a stable AustLang code that libraries and archives use as a fixed reference point across the many names and spellings one language can have. 
