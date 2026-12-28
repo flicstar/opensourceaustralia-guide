@@ -27,16 +27,16 @@
   summary: >-
     Open models, weights and training data.
   description: >-
-    Open source AI in Australia: open models and weights, training data transparency, and what counts as open.
+    Open models, weights and training data.
 
 - slug: open-data
   title: Open data
   type: whats-out-there
   icon: database
   summary: >-
-    Public datasets, civic technology, cultural collections and geospatial data.
+    Public datasets, civic technology, and geospatial data.
   description: >-
-    Australian open datasets: government portals, civic tech, GLAM collections, research and spatial data.
+    Australian open datasets: Government portals, civic tech, and geospatial data.
 
 - slug: open-apis
   title: Open APIs
@@ -45,7 +45,7 @@
   summary: >-
     Public APIs, developer tools and integration platforms.
   description: >-
-    Australian open APIs: government services, civic tech, and developer resources.
+    Public APIs, developer tools and integration platforms.
 
 - slug: open-standards
   title: Open standards
@@ -61,9 +61,9 @@
   type: whats-out-there
   icon: openweb
   summary: >-
-    Fediverse servers, open protocols and personal websites.
+    Australian corners of the open web.
   description: >-
-    Australian corners of the open web: fediverse servers, the people hosting them, IndieWeb sites and the protocols behind them.
+    Australian corners of the open web.
 
 - slug: open-science
   title: Open science
@@ -72,7 +72,7 @@
   summary: >-
     Open access research: publications, data and methods.
   description: >-
-    Australian open science: open access research, publications, data and methods.
+    Open access research, publications, data and methods.
 
 - slug: open-education
   title: Open education
@@ -81,7 +81,7 @@
   summary: >-
     Open textbooks and openly licensed teaching material.
   description: >-
-    Australian open education: open textbooks, the CAUL OER Collective, and openly licensed teaching and learning resources.
+    Open textbooks and openly licensed teaching and learning resources.
 
 - slug: open-culture
   title: Open culture
@@ -90,7 +90,7 @@
   summary: >-
     Openly licensed cultural heritage and collections.
   description: >-
-    Australian open culture: Wikimedia projects, open GLAM collections, and guidance on Indigenous cultural and intellectual property.
+    Openly licensed cultural heritage and collections.
 
 - slug: open-agriculture
   title: Open agriculture
@@ -99,7 +99,7 @@
   summary: >-
     Open source tools and data for food and farming.
   description: >-
-    Australian open agriculture: open source software for food and farming, seed saving networks, and openly licensed agricultural data.
+    Open source tools and data for food and farming.
 
 - slug: businesses-and-suppliers
   title: Businesses and suppliers
@@ -117,7 +117,7 @@
   summary: >-
     How Australian governments build and work with open source.
   description: >-
-    The policies, procurement practices and public sector initiatives shaping how Australian governments build, buy and share technology.
+    How Australian governments build and work with open source.
 
 # Find your people
 
