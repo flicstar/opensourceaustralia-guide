@@ -33,9 +33,6 @@ The site content is licensed under [CC BY 4.0](https://creativecommons.org/licen
 
 
 Reach out to me via email: :envelope: [hello@opensourceaustralia.guide](mailto:hello@opensourceaustralia.guide)
-## Contributors ✨
-
-Thanks goes to these wonderful people:
+## Contributors 
 
 [![Contributors](https://contrib.rocks/image?repo=flicstar/opensourceaustralia-guide)](https://github.com/flicstar/opensourceaustralia-guide/graphs/contributors)
-
