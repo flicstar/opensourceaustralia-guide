@@ -9,6 +9,8 @@ An information hub website for the Australian open source ecosystem: hardware an
 
 ## Contributing
 
+[![Contributors](https://contrib.rocks/image?repo=flicstar/opensourceaustralia-guide)](https://github.com/flicstar/opensourceaustralia-guide/graphs/contributors)
+
 This is a community garden. Corrections, missing entries and thoughtful refinements are welcome. Right now the most useful contribution is a link or a name for the [research backlog](RESEARCH-BACKLOG.md). Open an issue or a PR against that file, or see the [Google doc version](https://docs.google.com/document/d/1_6RP8DH57jTOLEeAZqtfAr8RNfr68mi8_ND75Guy9B0/edit?tab=t.0) if you don't have a GitHub account.
 
 An entry needs a significant Australian presence and a stated relationship to open source in Australia.
