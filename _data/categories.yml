@@ -92,15 +92,6 @@
   description: >-
     Openly licensed cultural heritage and collections.
 
-- slug: open-agriculture
-  title: Open agriculture
-  type: whats-out-there
-  icon: agriculture
-  summary: >-
-    Open source tools and data for food and farming.
-  description: >-
-    Open source tools and data for food and farming.
-
 - slug: businesses-and-suppliers
   title: Businesses and suppliers
   type: whats-out-there
