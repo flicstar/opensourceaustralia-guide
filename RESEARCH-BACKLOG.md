@@ -33,6 +33,8 @@ A list of FOSS projects with Australian origins or long-running Australian maint
 - [CiviCRM Elections extension](https://github.com/agileware/au.com.agileware.elections) - adds instant-runoff voting to CiviCRM, AGPL-3.0, built by Agileware in Australia. [Extension listing](https://civicrm.org/extensions/elections)
 - [OpenBMC](https://www.openbmc.org/) - Linux firmware stack for baseboard management controllers. Multi-vendor project with ongoing maintenance from the OzLabs team in Canberra. [Source](https://github.com/openbmc/openbmc). Still active?
 - [Enlightenment](https://www.enlightenment.org/), [Carsten Rasterman Haitzler](https://en.wikipedia.org/wiki/Carsten_Haitzler)
+- [Open Food Network](https://openfoodnetwork.org/about-us/)
+- AgReFed's Geodata-Harvester
 
 
 ## Open hardware
@@ -50,6 +52,11 @@ Crosslink to [Hackerspaces and makerspaces](#hackerspaces-and-makerspaces) page.
 - [GOSH Open science hardware](https://openhardware.science/). No Australian connection.
 - [Steph Piper MakerQueen](https://www.makerqueen.com.au/). Soldering kits
 - [Frugal IoT](https://frugaliot.naturalinnovation.org). Stack for IoT in resource constrained environment. Boards; firmware; servers; logger; UX. Australia (Byron) based.
+
+## Open data
+
+- [Australian Plant Phenomics Network (APPN)](https://www.plantphenomics.org.au/) — nine NCRIS-funded nodes across Australia. Data published CC BY 4.0 by default under their FAIR policy: https://www.plantphenomics.org.au/data/appn-data-publishing-and-licensing-policy. Also maintains open source linked-data tools (schemas, vocabularies, Python): https://github.com/aus-plant-phenomics-network/appn-linked-data — decide whether that's a separate open source software entry.
+- [Agricultural datasets](https://www.agrefed.org.au/AgriculturalDatasets.php)
 
 ## Open APIs
 
@@ -111,7 +118,21 @@ This is the page I most want to read and the one I don't know how to write. If y
 - [OpenSi](https://opensi.net/) are exploring the development of a truly Australian open source large language model, OzLLM, trained primarily on Australian data and designed to support Australia's sovereign AI capabilities.
 - [AI sovereignties](https://github.com/civic-interplay/ai-sovereignties) from [Civic Interplay](https://civicinterplay.io/). Also, [Australian data centres](https://datacentres.civicinterplay.io/). Does this belong under Open Science instead?
 
-## Education or Open learning
+## Open education
+
+
+
+## Open web
+
+Standards, governance, infrastructure, preservation and practice.
+
+- auDA, administers .au, 
+- APNIC, the regional internet registry
+- auIGF, the internet governance forum, already listed on the event page
+- PANDORA, the National Library's web archive, and Trove alongside it
+- The Internet Society's Australian chapter
+- IndieWeb practice and the fediverse as the publishing layer on top
+
 
 ## Blog posts
 
