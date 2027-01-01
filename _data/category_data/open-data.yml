@@ -176,6 +176,17 @@
   description: |
     A searchable collection of Australian local government planning applications, so you can see what is being built and knocked down near you.
 
+- slug: australian-health-insurance-open-data
+  name: Australian Health Insurance & Medicare Open Data
+  url: https://healthcovercompare.com.au/open-data/
+  type: civic-tech
+  sort_key: "050"
+  status: active
+  added: 2027-01
+  verified: 2027-01
+  description: |
+    Machine-readable CSV and JSON datasets covering all 47 APRA-registered Australian health funds, 272 Commonwealth-declared private hospitals, 2027 Medicare Benefits Schedule (MBS) rebates, MLS/LHC thresholds and OSHC deed insurers under CC BY 3.0 AU. Source datasets and R, Python and npm packages are published at [australian-health-insurance-open-data](https://github.com/healthcovercompare/australian-health-insurance-open-data) on GitHub.
+
 # Transport
 
 - slug: imove-transport-data-directory
