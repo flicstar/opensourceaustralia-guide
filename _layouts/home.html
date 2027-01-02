@@ -10,117 +10,39 @@ layout: default
     </div>
   </section>
 
-  <section class="home-categories">
-    <div class="home-categories__container wrapper">
-      <div class="home-categories__grid">
-
-        <a class="category-card" href="/open-source-software">
-          {% assign category = site.data.categories | where: "slug", "open-source-software" | first %}
-          {% assign icon_path = "icons/" | append: category.icon | append: ".svg" %}
-          <div class="category-card__header">
-            <div class="category-card__icon">{% include {{ icon_path }} %}</div>
-            <h3 class="category-card__title">Software</h3>
+  <section class="home-cta">
+    <div class="home-cta__container wrapper">
+      <div class="home-cta__grid">
+        <a class="home-cta__card home-cta__card--blue" href="/what-is-open-source">
+          <div class="home-cta__content">
+            <h2 class="home-cta__title">What is open source?</h2>
+            <p class="home-cta__description">Start with what open source actually means, and why it matters here.</p>
           </div>
-          <p class="category-card__description">Projects with Australian roots.</p>
         </a>
-
-        <a class="category-card" href="/open-hardware">
-          {% assign category = site.data.categories | where: "slug", "open-hardware" | first %}
-          {% assign icon_path = "icons/" | append: category.icon | append: ".svg" %}
-          <div class="category-card__header">
-            <div class="category-card__icon">{% include {{ icon_path }} %}</div>
-            <h3 class="category-card__title">Hardware</h3>
+        <a class="home-cta__card home-cta__card--teal" href="/explore#find-your-people">
+          <div class="home-cta__content">
+            <h2 class="home-cta__title">Find your people</h2>
+            <p class="home-cta__description">Discover groups and organisations, find where people talk, and see what's in their feed.</p>
           </div>
-          <p class="category-card__description">Open devices and published designs.</p>
         </a>
-
-        <a class="category-card" href="/open-data">
-          {% assign category = site.data.categories | where: "slug", "open-data" | first %}
-          {% assign icon_path = "icons/" | append: category.icon | append: ".svg" %}
-          <div class="category-card__header">
-            <div class="category-card__icon">{% include {{ icon_path }} %}</div>
-            <h3 class="category-card__title">Open data</h3>
-          </div>
-          <p class="category-card__description">Public datasets you can use.</p>
-        </a>
-
-        <a class="category-card" href="/open-standards">
-          {% assign category = site.data.categories | where: "slug", "open-standards" | first %}
-          {% assign icon_path = "icons/" | append: category.icon | append: ".svg" %}
-          <div class="category-card__header">
-            <div class="category-card__icon">{% include {{ icon_path }} %}</div>
-            <h3 class="category-card__title">Open standards</h3>
-          </div>
-          <p class="category-card__description">Shared rules for interoperable systems.</p>
-        </a>
-
-        <a class="category-card" href="/open-apis">
-          {% assign category = site.data.categories | where: "slug", "open-apis" | first %}
-          {% assign icon_path = "icons/" | append: category.icon | append: ".svg" %}
-          <div class="category-card__header">
-            <div class="category-card__icon">{% include {{ icon_path }} %}</div>
-            <h3 class="category-card__title">Open APIs</h3>
-          </div>
-          <p class="category-card__description">Things developers can build on.</p>
-        </a>
-
-        <a class="category-card" href="/open-science">
-          {% assign category = site.data.categories | where: "slug", "open-science" | first %}
-          {% assign icon_path = "icons/" | append: category.icon | append: ".svg" %}
-          <div class="category-card__header">
-            <div class="category-card__icon">{% include {{ icon_path }} %}</div>
-            <h3 class="category-card__title">Open science</h3>
-          </div>
-          <p class="category-card__description">Research anyone can check.</p>
-        </a>
-
-        <a class="category-card" href="/open-government">
-          {% assign category = site.data.categories | where: "slug", "open-government" | first %}
-          {% assign icon_path = "icons/" | append: category.icon | append: ".svg" %}
-          <div class="category-card__header">
-            <div class="category-card__icon">{% include {{ icon_path }} %}</div>
-            <h3 class="category-card__title">Government</h3>
-          </div>
-          <p class="category-card__description">Procurement rules and policy.</p>
-        </a>
-
-        <a class="category-card" href="/organisations">
-          {% assign category = site.data.categories | where: "slug", "organisations" | first %}
-          {% assign icon_path = "icons/" | append: category.icon | append: ".svg" %}
-          <div class="category-card__header">
-            <div class="category-card__icon">{% include {{ icon_path }} %}</div>
-            <h3 class="category-card__title">Organisations</h3>
-          </div>
-          <p class="category-card__description">Who's doing the work.</p>
-        </a>
-
-        <a class="category-card" href="/events">
-          <div class="category-card__header">
-            <div class="category-card__icon">{% include icons/event.svg %}</div>
-            <h3 class="category-card__title">Events</h3>
-          </div>
-          <p class="category-card__description">Conferences, meetups and hack days.</p>
-        </a>
-
       </div>
     </div>
   </section>
 
-  <section class="home-cta">
-    <div class="home-cta__container wrapper">
-      <div class="home-cta__card">
-        <div class="home-cta__content">
-          <h2 class="home-cta__title">New to all this?</h2>
-          <p class="home-cta__description">Start with what open source actually means, and why it matters here.</p>
-        </div>
-        <a href="/what-is-open-source" class="home-cta__button">What is open source?</a>
-      </div>
-      <div class="home-cta__card">
-        <div class="home-cta__content">
-          <h2 class="home-cta__title">Ready to jump in?</h2>
-          <p class="home-cta__description">Find where people talk, and what they read, watch and listen to.</p>
-        </div>
-        <a href="/explore#find-your-people" class="home-cta__button">Find your people</a>
+  <section class="home-categories">
+    <div class="home-categories__container wrapper">
+      <div class="home-categories__grid">
+        {% assign homepage_categories = site.data.categories | where: "type", "whats-out-there" %}
+        {% for category in homepage_categories %}
+          {% assign icon_path = "icons/" | append: category.icon | append: ".svg" %}
+          <a class="category-card" href="/{{ category.slug }}">
+            <div class="category-card__header">
+              <div class="category-card__icon">{% include {{ icon_path }} %}</div>
+              <h3 class="category-card__title">{{ category.title }}</h3>
+            </div>
+            <p class="category-card__description">{{ category.home_description }}</p>
+          </a>
+        {% endfor %}
       </div>
     </div>
   </section>

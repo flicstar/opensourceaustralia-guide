@@ -3,11 +3,12 @@
 # What's out there
 
 - slug: open-source-software
-  title: Open source software
+  title: Free and open source software
   type: whats-out-there
   icon: software
   summary: >-
     Free and open source software in Australia.
+  home_description: Software projects with Australian roots.
   description: >-
     Australian free and open source software projects, from infrastructure and public interest technology to developer tools.
 
@@ -17,6 +18,7 @@
   icon: hardware
   summary: >-
     Openly licensed hardware designs, makerspaces and repair-friendly devices.
+  home_description: Open devices and published designs.
   description: >-
     Hardware designs that anyone can study, modify and build.
 
@@ -26,6 +28,7 @@
   icon: ai
   summary: >-
     Open models, weights and training data.
+  home_description: Open models, weights and training data.
   description: >-
     Open models, weights and training data.
 
@@ -35,6 +38,7 @@
   icon: database
   summary: >-
     Public datasets, civic technology, and geospatial data.
+  home_description: Public datasets you can use.
   description: >-
     Australian open datasets: Government portals, civic tech, and geospatial data.
 
@@ -44,6 +48,7 @@
   icon: api
   summary: >-
     Public APIs, developer tools and integration platforms.
+  home_description: Things developers can build on.
   description: >-
     Public APIs, developer tools and integration platforms.
 
@@ -53,6 +58,7 @@
   icon: standards
   summary: >-
     Open standards for software, data and interoperability.
+  home_description: Shared rules for interoperable systems.
   description: >-
     Australian open standards for software, data and interoperability.
 
@@ -62,6 +68,7 @@
   icon: openweb
   summary: >-
     Australian corners of the open web.
+  home_description: Australian corners of the open web.
   description: >-
     Australian corners of the open web.
 
@@ -71,6 +78,7 @@
   icon: science
   summary: >-
     Open access research: publications, data and methods.
+  home_description: Research anyone can check.
   description: >-
     Open access research, publications, data and methods.
 
@@ -80,6 +88,7 @@
   icon: education
   summary: >-
     Open textbooks and openly licensed teaching material.
+  home_description: Open textbooks and teaching resources.
   description: >-
     Open textbooks and openly licensed teaching and learning resources.
 
@@ -89,6 +98,7 @@
   icon: culture
   summary: >-
     Openly licensed cultural heritage and collections.
+  home_description: Openly licensed cultural collections.
   description: >-
     Openly licensed cultural heritage and collections.
 
@@ -98,6 +108,7 @@
   icon: handshake
   summary: >-
     Australian businesses that work with open source.
+  home_description: Australian providers of open source services.
   description: >-
     Consultancies, hosting providers, trainers and suppliers working with open source software, hardware and data in Australia.
 
@@ -107,6 +118,7 @@
   icon: government
   summary: >-
     How Australian governments build and work with open source.
+  home_description: Procurement rules and policy.
   description: >-
     How Australian governments build and work with open source.
 

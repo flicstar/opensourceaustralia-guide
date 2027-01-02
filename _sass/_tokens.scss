@@ -55,6 +55,9 @@ $table-text-align: left;
 :root {
   --surface-page:      #F1F1F1;
   --surface-raised:    #FFFFFF;
+  --surface-cta-blue:  #1B2A4A;
+  --surface-cta-teal:  #1F6B62;
+  --surface-cta-hover: #FFFFFF;
   --surface-accent:    #E4EFED;   // callouts
   --surface-chip:      #E4EFED;   // tag fill
   --surface-target:    #F4F8F7;   // entry:target
@@ -85,12 +88,16 @@ $table-text-align: left;
   --on-invert-heading:  #FFFFFF;   // 12.6:1
   --on-invert-meta:     #C9D2E0;   //  9.0:1
   --on-invert-accent:   #4FC3B5;   //  7.9:1
+  --on-cta:             #FFFFFF;
+  --on-cta-hover:       #1B2A4A;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
     --surface-page:      #141D31;
     --surface-raised:    #1B2A4A;
+    --surface-cta-blue:  #556C99;
+    --surface-cta-teal:  #247A70;
     --surface-accent:    #a3b0af;
     --surface-chip:      #22354F;   // sits just above --surface-raised
     --surface-target:    #1B2A4A;

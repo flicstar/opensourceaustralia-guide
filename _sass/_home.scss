@@ -15,8 +15,7 @@
 .home-hero {
   @extend %full-bleed;
   background-color: var(--surface-raised);
-  padding: $spacing-unit * 1.2 0 $spacing-unit * 1.4;
-  border-bottom: 1px solid var(--rule);
+  padding: $spacing-unit 0 $spacing-unit * 0.8;
 }
 
 .home-hero__container {
@@ -54,7 +53,7 @@
 
 .home-categories__grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: $spacing-unit * 0.5;
 
   @include media-query($on-laptop) {
@@ -200,40 +199,72 @@
 
 /* ---------------------------------------------------------------------------
    Call-to-action section
-
-   The navy is an inset rounded card, not a full-width band, so it reads as an
-   object on the page rather than another stripe.
    --------------------------------------------------------------------------- */
 
 .home-cta {
   @extend %full-bleed;
   background-color: var(--surface-raised);
-  padding: $spacing-unit * 0.75 $spacing-unit $spacing-unit;
+  padding: $spacing-unit * 0.4 0 $spacing-unit;
 }
 
-.home-cta__container {
+.home-cta__grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: $spacing-unit * 0.75;
+  column-gap: $spacing-unit * 2.90;
+  row-gap: $spacing-unit * 0.75;
+  width: calc(85% + #{$spacing-unit * 0.375});
+  margin: 0 auto;
 
   @include media-query($on-laptop) {
     grid-template-columns: 1fr;
+    width: 90%;
+  }
+
+  @include media-query($on-palm) {
+    width: 100%;
   }
 }
 
 .home-cta__card {
-  background-color: var(--surface-invert);
-  border-radius: 12px;
-  padding: $spacing-unit * 0.9 $spacing-unit;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: $spacing-unit * 0.6;
+  padding: $spacing-unit * 0.9 $spacing-unit;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  color: var(--on-cta);
+  text-decoration: none;
+  transition: background-color 200ms ease-in-out, border-color 200ms ease-in-out, color 200ms ease-in-out;
+
+  &:visited {
+    color: var(--on-cta);
+  }
+
+  &:hover {
+    background-color: var(--surface-cta-hover);
+    border-color: var(--on-cta-hover);
+    color: var(--on-cta-hover);
+    text-decoration: none;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 3px;
+  }
 
   @include media-query($on-palm) {
     text-align: center;
     align-items: stretch;
   }
+}
+
+.home-cta__card--blue {
+  background-color: var(--surface-cta-blue);
+}
+
+.home-cta__card--teal {
+  background-color: var(--surface-cta-teal);
 }
 
 .home-cta__content {
@@ -244,7 +275,7 @@
   font-family: var(--font-display);
   font-size: 1.375rem;
   font-weight: 600;
-  color: var(--on-invert-heading);
+  color: inherit;
   margin: 0 0 $spacing-unit * 0.2 0;
   letter-spacing: -0.01em;
 }
@@ -252,37 +283,6 @@
 .home-cta__description {
   font-size: 0.9375rem;
   line-height: 1.6;
-  color: var(--on-invert-meta);
+  color: inherit;
   margin: 0;
-}
-
-.home-cta__button {
-  display: inline-block;
-  padding: 0.6rem 1.25rem;
-  background-color: transparent;
-  border: 1px solid var(--on-invert-accent);
-  border-radius: 8px;
-  color: var(--on-invert-accent);
-  font-weight: 500;
-  text-decoration: none;
-  font-size: 0.9375rem;
-  transition: background-color 200ms ease-in-out, color 200ms ease-in-out;
-  white-space: nowrap;
-
-  &:visited { color: var(--on-invert-accent); }
-
-  &:hover {
-    background-color: var(--on-invert-accent);
-    color: var(--surface-invert);
-  }
-
-  &:focus-visible {
-    outline: 2px solid var(--on-invert-accent);
-    outline-offset: 3px;
-  }
-
-  @include media-query($on-palm) {
-    display: block;
-    text-align: center;
-  }
 }
