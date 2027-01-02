@@ -8,7 +8,7 @@
     {%- include announcement.html -%}
     {%- include header.html -%}
 
-    <main class="page-content" aria-label="Content">
+    <main class="page-content{% if page.layout == 'home' %} page-content--home{% endif %}" aria-label="Content">
       <div class="wrapper">
         {{ content }}
       </div>

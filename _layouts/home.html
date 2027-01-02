@@ -46,4 +46,31 @@ layout: default
       </div>
     </div>
   </section>
+
+  <section class="home-blog" aria-labelledby="home-blog__heading">
+    <div class="home-blog__container wrapper">
+      <div class="home-blog__header">
+        <h2 class="home-blog__heading" id="home-blog__heading">Latest from the blog</h2>
+        <a href="{{ '/blog' | relative_url }}">All posts</a>
+      </div>
+      {% assign latest_post = site.posts.first %}
+      {% if latest_post %}
+        <article class="home-blog__post">
+          <p class="home-blog__date">
+            <time datetime="{{ latest_post.date | date_to_xmlschema }}">{{ latest_post.date | date: "%-d %B %Y" }}</time>
+          </p>
+          <h3 class="home-blog__title">
+            <a href="{{ latest_post.url | relative_url }}">{{ latest_post.title | escape }}</a>
+          </h3>
+          <p class="home-blog__summary">
+            {{ latest_post.description | default: latest_post.excerpt | strip_html | normalize_whitespace }}
+          </p>
+        </article>
+      {% else %}
+        <div class="home-blog__post">
+          <p class="home-blog__coming-soon">Coming soon.</p>
+        </div>
+      {% endif %}
+    </div>
+  </section>
 </div>

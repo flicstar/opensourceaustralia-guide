@@ -138,6 +138,76 @@
   margin: 0;
 }
 
+.home-blog {
+  @extend %full-bleed;
+  background-color: var(--surface-invert);
+  padding: $spacing-unit * 1.2 0;
+}
+
+.home-blog__header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: $spacing-unit * 0.5;
+  margin-bottom: $spacing-unit * 0.6;
+
+  @include media-query($on-palm) {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+.home-blog__heading {
+  color: var(--on-invert-heading);
+  margin: 0;
+}
+
+.home-blog__header a {
+  color: var(--on-invert-accent);
+
+  &:visited {
+    color: var(--on-invert-accent);
+  }
+
+  &:hover {
+    color: var(--on-invert-heading);
+  }
+
+  &:focus-visible {
+    outline-color: var(--on-invert-accent);
+  }
+}
+
+.home-blog__post {
+  max-width: 56rem;
+  margin-left: $spacing-unit * 0.5;
+  padding: $spacing-unit * 0.65 $spacing-unit * 0.8;
+  background-color: var(--surface-blog-card);
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.home-blog__date {
+  color: var(--text-meta);
+  font-size: 0.875rem;
+  margin: 0 0 $spacing-unit * 0.2;
+}
+
+.home-blog__coming-soon {
+  color: var(--text-meta);
+  margin: 0;
+}
+
+.home-blog__title {
+  font-size: 1.375rem;
+  margin: 0 0 $spacing-unit * 0.3;
+}
+
+.home-blog__summary {
+  max-width: 68ch;
+  margin: 0;
+}
+
 
 /* ---------------------------------------------------------------------------
    Under construction section
